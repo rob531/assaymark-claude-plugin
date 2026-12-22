@@ -18,12 +18,17 @@ plugin's `assaymark` connector, which is read-only and needs no account.
    one is an exact URL match.
 3. Call `get_assessment` with the chosen `server_id`.
 4. Report back:
-   - the tier and its one-line summary, and the evidence figure
+   - the tier and its one-line summary
+   - `model_certainty` (older name: `evidence`), as how sure the model is of its
+     own label. It isn't a measure of how much evidence there is
    - the axis labels that are the highest risk
    - when it was last assessed, and say so if the result is marked stale
    - the link to the server's AssayMark page, and the dispute link
    - the notice from the result, word for word
-5. If the status is `unassessed` or `under_recalibration`, say that AssayMark
+5. If the status is `unrated`, say the server was looked at but too little could
+   be checked to rate it, and list what the result says wasn't checked and why.
+   It is neither a good nor a bad mark.
+6. If the status is `unassessed` or `under_recalibration`, say that AssayMark
    has no published label for it yet. Don't guess one.
 
 ## How to word it

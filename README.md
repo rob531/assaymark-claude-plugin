@@ -6,7 +6,7 @@ estimate for an MCP server (or other agent protocol server) before you connect i
 - **Connector** `assaymark`: the public, read-only MCP lookup at `https://ai-assaymark.ai/mcp`.
   No account needed. Tools: `search_servers`, `get_assessment`.
 - **Skill** `check-mcp-server`: ask "is this MCP server risky?" or paste a server URL, and Claude
-  looks it up and reports the tier, the evidence, the date and the notice below.
+  looks it up and reports the tier, how certain the model is of it, the date and the notice below.
 
 No scripts, hooks or local servers: the plugin only points Claude at the lookup.
 

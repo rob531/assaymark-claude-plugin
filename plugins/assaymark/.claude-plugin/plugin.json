@@ -1,6 +1,6 @@
 {
   "name": "assaymark",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Look up AssayMark's evidence-weighed risk estimate for an MCP or other agent protocol server before you connect it. Read-only; results are automated heuristic estimations, not statements of fact or security advice.",
   "author": {
     "name": "AssayMark",
